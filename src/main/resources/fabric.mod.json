@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "starstitch",
+  "version": "${version}",
+  "name": "Starstitch",
+  "description": "Stitch your enemies into a constellation, then pull the thread.",
+  "environment": "*",
+  "entrypoints": { "main": ["com.starstitch.Starstitch"], "client": ["com.starstitch.StarstitchClient"] },
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": "1.21.1", "java": ">=21", "fabric-api": "*" }
+}
